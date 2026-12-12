@@ -82,3 +82,6 @@ See [PLAN.md](PLAN.md) for the complete architecture, evaluation data strategy, 
 ## License
 
 MIT — © 2026 Nous Research
+
+##Author
+Yash Badgujar
